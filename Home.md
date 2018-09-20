@@ -11,7 +11,4 @@ Anteckningar - Yaddle Fanpage:
 
 
 
-#### 2018 - 09/20
-
-
 
