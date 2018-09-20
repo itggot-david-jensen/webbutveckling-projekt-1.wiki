@@ -1,7 +1,7 @@
 Welcome to the webbutveckling-projekt-1 wiki!
 
 Anteckningar - Yaddle Fanpage:
-* Tre Sidor
+* Fyra Sidor
   * Home
   * Trivia
   * Appearances and Albums
