@@ -13,3 +13,11 @@
   Det mest problematiska var nog att vänja sig med GIT, då vi råkade arbeta i samma fil utan att tänka oss för.
 * Vad ska vi göra nästa gång?
   Nästa gång så ska vi göra klart grund-layouten och sedan färdigställa innehållet på de andra sidorna.
+
+### 2018 - 10/11
+* Vad har gått bra?
+  Vi har i stort sett färdigställt de delar av sidan som skall vara samma för alla sidor.
+* Vad har varit problematiskt?
+  Det som orsakade mest problem var att marginaler och paddings gjorde så att sidan gick sönder, men dessa problem är i skrivande stund åtgärdade.
+* Vad ska vi göra nästa gång?
+  Nästa gång skall vi göra färdigt content-delen och footern, då dessa är de två delar som skall vara konstanta som vi inte är färdiga med.
