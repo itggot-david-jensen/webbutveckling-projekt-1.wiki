@@ -1,4 +1,4 @@
-#### 2018 - 09/20
+### 2018 - 09/20
 * Vad har gått bra?
   Det som har gått bra är att vi har tagit fram ett subjekt för temat och skapat nödvändiga dokument.
 * Vad har varit problematiskt?
