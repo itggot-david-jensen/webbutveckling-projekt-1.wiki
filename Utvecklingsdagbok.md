@@ -21,3 +21,11 @@
   Det som orsakade mest problem var att marginaler och paddings gjorde så att sidan gick sönder, men dessa problem är i skrivande stund åtgärdade.
 * Vad ska vi göra nästa gång?
   Nästa gång skall vi göra färdigt content-delen och footern, då dessa är de två delar som skall vara konstanta som vi inte är färdiga med.
+
+### 2018 - 10/18
+* Vad har gått bra?
+  Vi har fått mycket gjort. Vi har blivit klar med designen och all content i footern och så har vi helt gjort klart 
+  trivia.html sidan.
+* Vad har varit problematiskt?
+  Vi hade lite problem när det gällde att få viss content att anpassa sig enligt en viss grid men lyckligtvis så löste vi 
+  problemet och lärde oss något nytt om grid layouter.
