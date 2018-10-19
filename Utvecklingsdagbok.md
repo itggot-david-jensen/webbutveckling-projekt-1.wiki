@@ -29,3 +29,6 @@
 * Vad har varit problematiskt?
   Vi hade lite problem när det gällde att få viss content att anpassa sig enligt en viss grid men lyckligtvis så löste vi 
   problemet och lärde oss något nytt om grid layouter.
+
+### 2018 - 10/19
+* Behövde bara färdigställa sidan då jag inte kunde lämna den ofärdig //David Jensen
